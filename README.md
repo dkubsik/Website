@@ -6,6 +6,7 @@ A simple, mobile-friendly website: plain HTML, CSS and JavaScript, with no build
 |---|---|
 | Home | `index.html` |
 | Services | `services.html` |
+| Aging in Place guide | `aging-in-place.html` |
 | Gallery | `gallery.html` |
 | About | `about.html` |
 | Contact | `contact.html` |
@@ -46,8 +47,8 @@ Search the files for these placeholder values and replace them with your own:
 
 - **Phone:** `(630) 555-0100` and `+16305550100`, in every `.html` file.
 - **Email:** `info@everableconstruction.com`, in every `.html` file.
-- **Home & services photos:** These use specific gallery photos, listed in `index.html`,
-  `services.html`, and near the top of `css/styles.css` (the two home page backgrounds). If you rename
+- **Home, services & guide photos:** These use specific gallery photos, listed in `index.html`,
+  `services.html`, `aging-in-place.html`, and near the top of `css/styles.css` (the two home page backgrounds). If you rename
   or delete one of those photos, update it there too.
 - **Contact form:** In `contact.html`, replace `YOUR_FORM_ID`. Create a free form at
   [formspree.io](https://formspree.io) and it will email each submission to you.
@@ -56,6 +57,11 @@ Search the files for these placeholder values and replace them with your own:
   `about.html` and `contact.html`.
 - **"Licensed & insured":** This appears in the footer and on the About page. Keep it only if it
   applies to you.
+
+## Colors
+
+All colors are defined at the top of `css/styles.css`. Navy is the main color. Two browns are
+the secondary colors: `--walnut` for aging-in-place accents and `--brown` for buttons and highlights.
 
 ## Publishing (free with GitHub Pages)
 

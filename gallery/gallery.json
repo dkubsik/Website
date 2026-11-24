@@ -14,18 +14,58 @@
       "title": "Primary bath double vanity",
       "before": "gallery/before-after/03-primary-bath-double-vanity-before.jpg",
       "after": "gallery/before-after/03-primary-bath-double-vanity-after.jpg"
+    },
+    {
+      "title": "Balcony French doors",
+      "before": "gallery/before-after/04-balcony-French-doors-before.jpg",
+      "after": "gallery/before-after/04-balcony-French-doors-after.jpg"
+    },
+    {
+      "title": "Lakefront windows and trim",
+      "before": "gallery/before-after/05-lakefront-windows-and-trim-before.jpg",
+      "after": "gallery/before-after/05-lakefront-windows-and-trim-after.jpg"
     }
   ],
   "photos": [
     {
-      "src": "gallery/aging-in-place/01-grab-bar-and-handheld-shower.jpg",
+      "src": "gallery/aging-in-place/01-accessible-shower-in-progress-bathroom-gutted.jpg",
+      "category": "aging-in-place",
+      "caption": "Accessible shower in progress bathroom gutted"
+    },
+    {
+      "src": "gallery/aging-in-place/02-accessible-shower-in-progress-cement-board-walls.jpg",
+      "category": "aging-in-place",
+      "caption": "Accessible shower in progress cement board walls"
+    },
+    {
+      "src": "gallery/aging-in-place/03-grab-bar-and-handheld-shower.jpg",
       "category": "aging-in-place",
       "caption": "Grab bar and handheld shower"
     },
     {
-      "src": "gallery/aging-in-place/02-shower-grab-bar-and-corner-seat.jpg",
+      "src": "gallery/aging-in-place/04-shower-grab-bar-and-corner-seat.jpg",
       "category": "aging-in-place",
       "caption": "Shower grab bar and corner seat"
+    },
+    {
+      "src": "gallery/aging-in-place/05-kitchen-island-with-roll-under-seating.jpg",
+      "category": "aging-in-place",
+      "caption": "Kitchen island with roll under seating"
+    },
+    {
+      "src": "gallery/aging-in-place/06-wide-open-walkways-and-level-flooring.jpg",
+      "category": "aging-in-place",
+      "caption": "Wide open walkways and level flooring"
+    },
+    {
+      "src": "gallery/aging-in-place/07-open-dining-area-with-room-to-turn.jpg",
+      "category": "aging-in-place",
+      "caption": "Open dining area with room to turn"
+    },
+    {
+      "src": "gallery/aging-in-place/08-open-kitchen-and-living-area.jpg",
+      "category": "aging-in-place",
+      "caption": "Open kitchen and living area"
     },
     {
       "src": "gallery/bathrooms/01-marble-bath-with-walk-in-shower.jpg",
@@ -66,6 +106,41 @@
       "src": "gallery/bathrooms/08-dark-tile-steam-shower.jpg",
       "category": "bathrooms",
       "caption": "Dark tile steam shower"
+    },
+    {
+      "src": "gallery/bathrooms/09-walk-in-shower-and-soaking-tub.jpg",
+      "category": "bathrooms",
+      "caption": "Walk in shower and soaking tub"
+    },
+    {
+      "src": "gallery/windows-doors/01-new-French-doors.jpg",
+      "category": "windows-doors",
+      "caption": "New French doors"
+    },
+    {
+      "src": "gallery/windows-doors/02-double-hung-windows-and-trim.jpg",
+      "category": "windows-doors",
+      "caption": "Double hung windows and trim"
+    },
+    {
+      "src": "gallery/windows-doors/03-French-door-replacement-in-progress.jpg",
+      "category": "windows-doors",
+      "caption": "French door replacement in progress"
+    },
+    {
+      "src": "gallery/interiors/01-kitchen-and-flooring-remodel.jpg",
+      "category": "interiors",
+      "caption": "Kitchen and flooring remodel"
+    },
+    {
+      "src": "gallery/interiors/02-arched-doorway-and-refinished-floors.jpg",
+      "category": "interiors",
+      "caption": "Arched doorway and refinished floors"
+    },
+    {
+      "src": "gallery/interiors/03-living-room-refresh.jpg",
+      "category": "interiors",
+      "caption": "Living room refresh"
     }
   ]
 }
