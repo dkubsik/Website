@@ -1,0 +1,34 @@
+name: Update gallery
+
+# Whenever photos are added, removed or renamed in gallery/, rebuild
+# gallery/gallery.json so the Gallery page shows them.
+on:
+  push:
+    paths:
+      - "gallery/**"
+      - "!gallery/gallery.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/build_gallery.py
+      - name: Commit gallery.json if it changed
+        run: |
+          if git diff --quiet -- gallery/gallery.json; then
+            echo "No changes."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+            git add gallery/gallery.json
+            git commit -m "Update gallery photo list"
+            git push
+          fi

@@ -1,1 +1,68 @@
-# Website
+# Everable Construction website
+
+A simple, mobile-friendly website: plain HTML, CSS and JavaScript, with no build step.
+
+| Page | File |
+|---|---|
+| Home | `index.html` |
+| Services | `services.html` |
+| Gallery | `gallery.html` |
+| About | `about.html` |
+| Contact | `contact.html` |
+
+Styles live in `css/styles.css`, and scripts live in `js/`.
+
+## Adding gallery photos
+
+1. On GitHub, open the `gallery/` folder and pick a category folder:
+   - `aging-in-place/`
+   - `bathrooms/`
+   - `windows-doors/`
+   - `interiors/`
+2. Click **Add file → Upload files**, drag your photos in, and click **Commit changes**.
+3. That's it. A GitHub Action (`.github/workflows/gallery.yml`) rebuilds
+   `gallery/gallery.json` within a minute or two, and the photos appear on the Gallery page.
+
+Tips:
+- **The file name becomes the caption.** For example, `curbless-shower-oak-park.jpg` shows as
+  "Curbless shower oak park".
+- To control the order, start names with numbers, such as `01-…` and `02-…`. The numbers are
+  not shown in the caption.
+- Resize photos to about 2000px wide before uploading so the page loads quickly on phones.
+- To add a new category, create a new folder inside `gallery/`.
+- To remove a photo, delete it from the folder.
+
+If you edit the site on your own computer instead of on GitHub, run `python3 scripts/build_gallery.py`
+after adding photos.
+
+## Things to replace before going live
+
+Search the files for these placeholder values and replace them with your own:
+
+- **Phone:** `(630) 555-0100` and `+16305550100`, in every `.html` file.
+- **Email:** `info@everableconstruction.com`, in every `.html` file.
+- **Contact form:** In `contact.html`, replace `YOUR_FORM_ID`. Create a free form at
+  [formspree.io](https://formspree.io) and it will email each submission to you.
+  Until you do this, the form tells visitors to call.
+- **About page story, service area and business hours:** Look for the `EDIT ME` comments in
+  `about.html` and `contact.html`.
+- **"Licensed & insured":** This appears in the footer and on the About page. Keep it only if it
+  applies to you.
+
+## Publishing (free with GitHub Pages)
+
+1. In the repository, go to **Settings → Pages**.
+2. Under **Source**, choose **Deploy from a branch**, then select your main branch and the `/ (root)` folder.
+3. The site goes live at `https://<username>.github.io/<repo>/`. You can connect your own domain
+   on that same settings page.
+
+Also turn on **Settings → Actions → General → Workflow permissions → Read and write**
+so that the gallery update can save its changes.
+
+## Previewing locally
+
+```
+python3 -m http.server
+```
+
+Then open http://localhost:8000.
