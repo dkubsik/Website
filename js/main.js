@@ -15,6 +15,36 @@
     el.textContent = new Date().getFullYear();
   });
 
+  // Before / after sliders: any element with class "ba" containing a range input
+  window.initBeforeAfter = function (root) {
+    (root || document).querySelectorAll(".ba").forEach(function (ba) {
+      var range = ba.querySelector("input[type=range]");
+      if (!range || range.dataset.ready) return;
+      range.dataset.ready = "1";
+      var set = function () { ba.style.setProperty("--pos", range.value + "%"); };
+      range.addEventListener("input", set);
+      // Drag anywhere on the photo (mouse, finger or pen)
+      var dragging = false;
+      var move = function (e) {
+        var r = ba.getBoundingClientRect();
+        var pct = Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100));
+        range.value = pct;
+        set();
+      };
+      ba.addEventListener("pointerdown", function (e) {
+        dragging = true;
+        ba.setPointerCapture(e.pointerId);
+        move(e);
+      });
+      ba.addEventListener("pointermove", function (e) { if (dragging) move(e); });
+      ["pointerup", "pointercancel"].forEach(function (t) {
+        ba.addEventListener(t, function () { dragging = false; });
+      });
+      set();
+    });
+  };
+  window.initBeforeAfter();
+
   // Contact form
   var form = document.getElementById("contact-form");
   if (!form) return;

@@ -114,12 +114,42 @@
     startX = null;
   });
 
+  function buildBeforeAfter(pairs) {
+    var wrap = document.getElementById("ba-grid");
+    pairs.forEach(function (p) {
+      var card = document.createElement("figure");
+      card.className = "ba-card";
+      card.style.margin = "0";
+      card.innerHTML =
+        '<div class="ba">' +
+        '<img class="ba-after" alt="" loading="lazy">' +
+        '<img class="ba-before" alt="" loading="lazy">' +
+        '<span class="ba-line"></span>' +
+        '<span class="ba-label b">Before</span><span class="ba-label a">After</span>' +
+        '<input type="range" min="0" max="100" value="50">' +
+        "</div><figcaption><h3></h3></figcaption>";
+      var imgs = card.querySelectorAll("img");
+      imgs[0].src = p.after;
+      imgs[0].alt = p.title + ", after";
+      imgs[1].src = p.before;
+      imgs[1].alt = p.title + ", before";
+      card.querySelector("input").setAttribute("aria-label", "Compare before and after: " + p.title);
+      card.querySelector("h3").textContent = p.title;
+      wrap.appendChild(card);
+    });
+    document.getElementById("ba-section").hidden = false;
+    if (window.initBeforeAfter) window.initBeforeAfter(wrap);
+  }
+
   fetch("gallery/gallery.json", { cache: "no-cache" })
-    .then(function (r) { return r.ok ? r.json() : []; })
-    .catch(function () { return []; })
+    .then(function (r) { return r.ok ? r.json() : {}; })
+    .catch(function () { return {}; })
     .then(function (data) {
-      photos = Array.isArray(data) ? data : [];
-      if (!photos.length) { empty.hidden = false; return; }
+      if (Array.isArray(data)) data = { photos: data };
+      var pairs = data.beforeAfter || [];
+      photos = data.photos || [];
+      if (pairs.length) buildBeforeAfter(pairs);
+      if (!photos.length && !pairs.length) { empty.hidden = false; return; }
       buildFilters();
       render("all");
     });

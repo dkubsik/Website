@@ -49,12 +49,20 @@
       <div class="container">
         <span class="eyebrow">Gallery</span>
         <h1>Our work.</h1>
-        <p class="lead">A look at recent projects around Chicagoland. Tap any photo to see it larger.</p>
+        <p class="lead">Before-and-after transformations and finished projects from around Chicagoland. Tap any photo to see it larger.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
+        <div id="ba-section" hidden>
+          <span class="eyebrow">Before &amp; after</span>
+          <h2>See the transformation.</h2>
+          <p class="lead subhead">Drag the slider across each photo to compare before and after.</p>
+          <div class="ba-grid" id="ba-grid"></div>
+          <span class="eyebrow">Project photos</span>
+          <h2 class="subhead">Finished work.</h2>
+        </div>
         <div class="filter-bar" role="group" aria-label="Filter photos by category" id="gallery-filters"></div>
         <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
         <div class="gallery-empty" id="gallery-empty" hidden>

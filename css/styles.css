@@ -287,14 +287,14 @@ p  { margin: 0 0 1em; }
 .split-hero .aging   { background: var(--sage); }
 .split-hero .aging::before {
   background-image:
-    linear-gradient(160deg, rgba(47,107,94,0.80), rgba(22,58,50,0.95)),
-    var(--hero-aging, none);
+    linear-gradient(180deg, rgba(22,58,50,0.30) 0%, rgba(22,58,50,0.80) 45%, rgba(18,48,41,0.96) 100%),
+    url("../gallery/aging-in-place/02-shower-grab-bar-and-corner-seat.jpg");
 }
 .split-hero .build   { background: var(--navy); }
 .split-hero .build::before {
   background-image:
-    linear-gradient(200deg, rgba(31,58,77,0.78), rgba(15,30,41,0.95)),
-    var(--hero-build, none);
+    linear-gradient(180deg, rgba(15,30,41,0.30) 0%, rgba(15,30,41,0.80) 45%, rgba(12,24,33,0.96) 100%),
+    url("../gallery/before-after/02-primary-bath-tub-and-shower-after.jpg");
 }
 .split-hero .art {
   position: absolute;
@@ -340,7 +340,7 @@ p  { margin: 0 0 1em; }
 
 @media (max-width: 800px) {
   .split-hero { grid-template-columns: 1fr; min-height: 0; }
-  .split-hero .half { padding: 48px 20px; min-height: 420px; }
+  .split-hero .half { padding: 200px 20px 48px; min-height: 420px; }
   .split-hero .art { top: 24px; right: 20px; width: 120px; }
 }
 
@@ -589,7 +589,7 @@ p  { margin: 0 0 1em; }
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 16px;
 }
 .gallery-item {
@@ -600,7 +600,7 @@ p  { margin: 0 0 1em; }
   border-radius: 12px;
   overflow: hidden;
   background: var(--paper-2);
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 4;
   cursor: zoom-in;
 }
 .gallery-item img {
@@ -802,3 +802,88 @@ fieldset.field { border: 0; padding: 0; margin: 0 0 20px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Before / after slider ---------- */
+.ba-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 64px;
+}
+.ba-card h3 { font-size: 1.2rem; margin: 12px 0 0; }
+.ba {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--paper-2);
+  user-select: none;
+  touch-action: pan-y;
+  --pos: 50%;
+}
+.ba img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.ba .ba-before { clip-path: inset(0 calc(100% - var(--pos)) 0 0); }
+.ba .ba-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--pos);
+  width: 3px;
+  margin-left: -1.5px;
+  background: var(--white);
+  box-shadow: 0 0 8px rgba(0,0,0,0.4);
+  pointer-events: none;
+}
+.ba .ba-line::after {
+  content: "\2039\00a0\203A";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 48px;
+  height: 48px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--navy-deep);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 44px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+.ba .ba-label {
+  position: absolute;
+  top: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.ba .ba-label.b { left: 12px; background: rgba(21,42,57,0.85); color: var(--white); }
+.ba .ba-label.a { right: 12px; background: var(--amber); color: var(--white); }
+.ba input[type="range"] {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;   /* dragging is handled in main.js; input is kept for keyboard users */
+}
+.ba { cursor: ew-resize; }
+.ba:has(input:focus-visible) { outline: 3px solid var(--amber); outline-offset: 3px; }
+
+.feature-art.photo { aspect-ratio: 4 / 5; }
+.feature-art.photo .ba { aspect-ratio: auto; height: 100%; width: 100%; border-radius: 0; }
+
+.subhead { margin: 0 0 20px; }

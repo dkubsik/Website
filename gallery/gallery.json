@@ -1,1 +1,71 @@
-[]
+{
+  "beforeAfter": [
+    {
+      "title": "Family bathroom",
+      "before": "gallery/before-after/01-family-bathroom-before.jpg",
+      "after": "gallery/before-after/01-family-bathroom-after.jpg"
+    },
+    {
+      "title": "Primary bath tub and shower",
+      "before": "gallery/before-after/02-primary-bath-tub-and-shower-before.jpg",
+      "after": "gallery/before-after/02-primary-bath-tub-and-shower-after.jpg"
+    },
+    {
+      "title": "Primary bath double vanity",
+      "before": "gallery/before-after/03-primary-bath-double-vanity-before.jpg",
+      "after": "gallery/before-after/03-primary-bath-double-vanity-after.jpg"
+    }
+  ],
+  "photos": [
+    {
+      "src": "gallery/aging-in-place/01-grab-bar-and-handheld-shower.jpg",
+      "category": "aging-in-place",
+      "caption": "Grab bar and handheld shower"
+    },
+    {
+      "src": "gallery/aging-in-place/02-shower-grab-bar-and-corner-seat.jpg",
+      "category": "aging-in-place",
+      "caption": "Shower grab bar and corner seat"
+    },
+    {
+      "src": "gallery/bathrooms/01-marble-bath-with-walk-in-shower.jpg",
+      "category": "bathrooms",
+      "caption": "Marble bath with walk in shower"
+    },
+    {
+      "src": "gallery/bathrooms/02-walnut-vanity-and-soaking-tub.jpg",
+      "category": "bathrooms",
+      "caption": "Walnut vanity and soaking tub"
+    },
+    {
+      "src": "gallery/bathrooms/03-blue-tile-powder-room.jpg",
+      "category": "bathrooms",
+      "caption": "Blue tile powder room"
+    },
+    {
+      "src": "gallery/bathrooms/04-modern-powder-room.jpg",
+      "category": "bathrooms",
+      "caption": "Modern powder room"
+    },
+    {
+      "src": "gallery/bathrooms/05-subway-tile-walk-in-shower.jpg",
+      "category": "bathrooms",
+      "caption": "Subway tile walk in shower"
+    },
+    {
+      "src": "gallery/bathrooms/06-walk-in-shower-with-glass-doors.jpg",
+      "category": "bathrooms",
+      "caption": "Walk in shower with glass doors"
+    },
+    {
+      "src": "gallery/bathrooms/07-tub-and-tile-bath-remodel.jpg",
+      "category": "bathrooms",
+      "caption": "Tub and tile bath remodel"
+    },
+    {
+      "src": "gallery/bathrooms/08-dark-tile-steam-shower.jpg",
+      "category": "bathrooms",
+      "caption": "Dark tile steam shower"
+    }
+  ]
+}

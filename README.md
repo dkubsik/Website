@@ -19,6 +19,7 @@ Styles live in `css/styles.css`, and scripts live in `js/`.
    - `bathrooms/`
    - `windows-doors/`
    - `interiors/`
+   - `before-after/` (see below)
 2. Click **Add file → Upload files**, drag your photos in, and click **Commit changes**.
 3. That's it. A GitHub Action (`.github/workflows/gallery.yml`) rebuilds
    `gallery/gallery.json` within a minute or two, and the photos appear on the Gallery page.
@@ -28,7 +29,11 @@ Tips:
   "Curbless shower oak park".
 - To control the order, start names with numbers, such as `01-…` and `02-…`. The numbers are
   not shown in the caption.
-- Resize photos to about 2000px wide before uploading so the page loads quickly on phones.
+- **Before & after sliders:** Put both photos in `gallery/before-after/`, with names that
+  match except for the ending `-before` or `-after`. For example, use `04-hall-bath-before.jpg`
+  and `04-hall-bath-after.jpg`. Each pair becomes a slider on the Gallery page that visitors drag to compare.
+- **Before uploading,** shrink photos to about 1600px on the long side. Most phones can
+  "export" or "share" a smaller size, and this makes the page load quickly on phones.
 - To add a new category, create a new folder inside `gallery/`.
 - To remove a photo, delete it from the folder.
 
@@ -41,6 +46,9 @@ Search the files for these placeholder values and replace them with your own:
 
 - **Phone:** `(630) 555-0100` and `+16305550100`, in every `.html` file.
 - **Email:** `info@everableconstruction.com`, in every `.html` file.
+- **Home & services photos:** These use specific gallery photos, listed in `index.html`,
+  `services.html`, and near the top of `css/styles.css` (the two home page backgrounds). If you rename
+  or delete one of those photos, update it there too.
 - **Contact form:** In `contact.html`, replace `YOUR_FORM_ID`. Create a free form at
   [formspree.io](https://formspree.io) and it will email each submission to you.
   Until you do this, the form tells visitors to call.
