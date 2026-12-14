@@ -56,6 +56,7 @@
     if (box) box.checked = true;
   }
 
+  var CONTACT_EMAIL = "contact@everableconstruction.com";
   var status = document.getElementById("form-status");
   function show(kind, msg) {
     status.className = "form-status " + kind;
@@ -64,8 +65,23 @@
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+    // No Formspree form set up yet: open the visitor's email app with the request filled in.
     if (form.action.indexOf("YOUR_FORM_ID") !== -1) {
-      show("err", "This form isn't connected yet. Please call us in the meantime. (Site owner: see README to set up the form.)");
+      var d = new FormData(form);
+      var lines = [
+        "Name: " + (d.get("name") || ""),
+        "Phone: " + (d.get("phone") || ""),
+        "Email: " + (d.get("email") || ""),
+        "Town / ZIP: " + (d.get("town") || ""),
+        "Interested in: " + d.getAll("service").join(", "),
+        "Best way to reach me: " + (d.get("contact_preference") || ""),
+        "",
+        d.get("message") || ""
+      ];
+      location.href = "mailto:" + CONTACT_EMAIL +
+        "?subject=" + encodeURIComponent("Estimate request from " + (d.get("name") || "website")) +
+        "&body=" + encodeURIComponent(lines.join("\n"));
+      show("ok", "Your email app should open with your request filled in. Just press Send. If nothing opens, email us at " + CONTACT_EMAIL + ".");
       return;
     }
     var btn = form.querySelector('button[type="submit"]');
@@ -82,7 +98,7 @@
         show("ok", "Thank you! We received your request and will be in touch within one business day.");
       })
       .catch(function () {
-        show("err", "Sorry, something went wrong sending your message. Please call us instead.");
+        show("err", "Sorry, something went wrong sending your message. Please email us at " + CONTACT_EMAIL + " instead.");
       })
       .finally(function () {
         btn.disabled = false;

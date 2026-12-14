@@ -46,13 +46,13 @@ after adding photos.
 Search the files for these placeholder values and replace them with your own:
 
 - **Phone:** `(630) 555-0100` and `+16305550100`, in every `.html` file.
-- **Email:** `info@everableconstruction.com`, in every `.html` file.
+- **Email:** `contact@everableconstruction.com` is set. To change it, replace it in every `.html` file and in `js/main.js`.
 - **Home, services & guide photos:** These use specific gallery photos, listed in `index.html`,
   `services.html`, `aging-in-place.html`, and near the top of `css/styles.css` (the two home page backgrounds). If you rename
   or delete one of those photos, update it there too.
 - **Contact form:** In `contact.html`, replace `YOUR_FORM_ID`. Create a free form at
   [formspree.io](https://formspree.io) and it will email each submission to you.
-  Until you do this, the form tells visitors to call.
+  Until you do this, the form opens the visitor's email app with their request already written out to you.
 - **About page story, service area and business hours:** Look for the `EDIT ME` comments in
   `about.html` and `contact.html`.
 - **"Licensed & insured":** This appears in the footer and on the About page. Keep it only if it
