@@ -35,9 +35,18 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="aging-in-place.html">Aging in Place</a></li>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="about.html">About</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-everable">Everable <span class="sub-sm">Aging in Place</span></button>
+            <ul class="sub" id="sub-everable">
+              <li class="sub-intro">Everable is our aging-in-place division.</li>
+              <li><a href="aging-in-place.html">Everable overview</a></li>
+              <li><a href="aging-in-place.html#services">Accessible modifications</a></li>
+              <li><a href="aging-in-place.html#checklist">Planning checklist</a></li>
+              <li><a href="gallery.html?cat=aging-in-place">Accessible projects</a></li>
+            </ul>
+          </li>
           <li><a class="btn btn-primary" href="contact.html" aria-current="page">Contact Us</a></li>
         </ul>
       </nav>
@@ -81,16 +90,17 @@
           <fieldset class="field">
             <legend>What can we help with? <span class="hint">(choose any)</span></legend>
             <div class="choice-group">
-              <label class="choice"><input type="checkbox" name="service" value="Aging in place" data-key="aging"> Aging in place</label>
               <label class="choice"><input type="checkbox" name="service" value="Bathroom" data-key="bath"> Bathroom</label>
+              <label class="choice"><input type="checkbox" name="service" value="Kitchen" data-key="kitchen"> Kitchen</label>
               <label class="choice"><input type="checkbox" name="service" value="Windows &amp; doors" data-key="windows"> Windows &amp; doors</label>
               <label class="choice"><input type="checkbox" name="service" value="Interior remodeling" data-key="interior"> Interior remodeling</label>
+              <label class="choice"><input type="checkbox" name="service" value="Aging in place (Everable)" data-key="aging"> Aging in place (Everable)</label>
               <label class="choice"><input type="checkbox" name="service" value="Not sure yet"> Not sure yet</label>
             </div>
           </fieldset>
           <div class="field">
             <label for="message">Tell us about your project</label>
-            <textarea id="message" name="message" placeholder="For example: My mother has trouble getting in and out of the tub and we'd like a walk-in shower."></textarea>
+            <textarea id="message" name="message" placeholder="For example: We'd like to remodel our primary bathroom with a walk-in shower and a freestanding tub."></textarea>
           </div>
           <div class="field">
             <label for="contact-pref">Best way to reach you</label>
@@ -138,25 +148,25 @@
             <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1f3a4d"/><path d="M10 24 24 12l14 12" fill="none" stroke="#e0b98f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 22v14h18V22" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M20 36v-7h8v7" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
             <span class="brand-name">Everbylt<small>Construction</small></span>
           </a>
-          <p>Aging-in-place modifications and quality remodeling for homes across Chicagoland.</p>
-        </div>
-        <div>
-          <h4>Aging in Place</h4>
-          <ul>
-            <li><a href="services.html#aging-in-place">Accessible bathrooms</a></li>
-            <li><a href="services.html#aging-in-place">Grab bars &amp; railings</a></li>
-            <li><a href="services.html#aging-in-place">Wider doorways</a></li>
-            <li><a href="services.html#aging-in-place">Ramps &amp; entries</a></li>
-            <li><a href="aging-in-place.html">Planning checklist</a></li>
-          </ul>
+          <p>Luxury interior remodeling for homes across Chicagoland, and home of Everable, our aging-in-place division.</p>
         </div>
         <div>
           <h4>Remodeling</h4>
           <ul>
-            <li><a href="services.html#windows-doors">Windows &amp; doors</a></li>
             <li><a href="services.html#bathrooms">Bathrooms</a></li>
+            <li><a href="services.html#kitchens">Kitchens</a></li>
+            <li><a href="services.html#windows-doors">Windows &amp; doors</a></li>
             <li><a href="services.html#interiors">Interior remodeling</a></li>
             <li><a href="gallery.html">Project gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Everable &middot; Aging in Place</h4>
+          <ul>
+            <li><a href="aging-in-place.html">About Everable</a></li>
+            <li><a href="aging-in-place.html#services">Accessible modifications</a></li>
+            <li><a href="aging-in-place.html#checklist">Planning checklist</a></li>
+            <li><a href="gallery.html?cat=aging-in-place">Accessible projects</a></li>
           </ul>
         </div>
         <div>

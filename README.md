@@ -6,7 +6,7 @@ A simple, mobile-friendly website: plain HTML, CSS and JavaScript, with no build
 |---|---|
 | Home | `index.html` |
 | Services | `services.html` |
-| Aging in Place guide | `aging-in-place.html` |
+| Everable (aging-in-place division, reached from the nav dropdown) | `aging-in-place.html` |
 | Gallery | `gallery.html` |
 | About | `about.html` |
 | Contact | `contact.html` |
@@ -16,10 +16,11 @@ Styles live in `css/styles.css`, and scripts live in `js/`.
 ## Adding gallery photos
 
 1. On GitHub, open the `gallery/` folder and pick a category folder:
-   - `aging-in-place/`
    - `bathrooms/`
+   - `kitchens/`
    - `windows-doors/`
    - `interiors/`
+   - `aging-in-place/` (Everable photos; shown under the Everable filter, not in "All projects")
    - `before-after/` (see below)
 2. Click **Add file → Upload files**, drag your photos in, and click **Commit changes**.
 3. That's it. A GitHub Action (`.github/workflows/gallery.yml`) rebuilds
@@ -48,7 +49,7 @@ Search the files for these placeholder values and replace them with your own:
 - **Phone:** `(630) 555-0100` and `+16305550100`, in every `.html` file.
 - **Email:** `contact@everableconstruction.com` is set. To change it, replace it in every `.html` file and in `js/main.js`.
 - **Home, services & guide photos:** These use specific gallery photos, listed in `index.html`,
-  `services.html`, `aging-in-place.html`, and near the top of `css/styles.css` (the two home page backgrounds). If you rename
+  `services.html`, `aging-in-place.html`, and near the top of `css/styles.css` (the home page hero background). If you rename
   or delete one of those photos, update it there too.
 - **Contact form:** In `contact.html`, replace `YOUR_FORM_ID`. Create a free form at
   [formspree.io](https://formspree.io) and it will email each submission to you.
@@ -61,7 +62,7 @@ Search the files for these placeholder values and replace them with your own:
 ## Colors
 
 All colors are defined at the top of `css/styles.css`. Navy is the main color. Two browns are
-the secondary colors: `--walnut` for aging-in-place accents and `--brown` for buttons and highlights.
+the secondary colors: `--walnut` for the Everable division and `--brown` for buttons and highlights.
 
 ## Publishing (free with GitHub Pages)
 

@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aging-in-Place Planning Guide | Everbylt Construction</title>
-  <meta name="description" content="A practical aging-in-place checklist for Chicagoland homeowners: entries, bathrooms, kitchens, hallways, stairs, lighting and more.">
-  <meta property="og:title" content="Aging-in-Place Planning Guide | Everbylt Construction">
+  <title>Everable Aging in Place | Everbylt Construction</title>
+  <meta name="description" content="Everable, the aging-in-place division of Everbylt Construction: accessible bathrooms, grab bars, wider doorways, ramps and a room-by-room planning checklist for Chicagoland homes.">
+  <meta property="og:title" content="Everable Aging in Place | Everbylt Construction">
   <meta property="og:description" content="A practical aging-in-place checklist for Chicagoland homeowners: entries, bathrooms, kitchens, hallways, stairs, lighting and more.">
   <meta name="theme-color" content="#1f3a4d">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
@@ -35,9 +35,18 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services</a></li>
-          <li><a href="aging-in-place.html" aria-current="page">Aging in Place</a></li>
           <li><a href="gallery.html">Gallery</a></li>
           <li><a href="about.html">About</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-everable" aria-current="page">Everable <span class="sub-sm">Aging in Place</span></button>
+            <ul class="sub" id="sub-everable">
+              <li class="sub-intro">Everable is our aging-in-place division.</li>
+              <li><a href="aging-in-place.html">Everable overview</a></li>
+              <li><a href="aging-in-place.html#services">Accessible modifications</a></li>
+              <li><a href="aging-in-place.html#checklist">Planning checklist</a></li>
+              <li><a href="gallery.html?cat=aging-in-place">Accessible projects</a></li>
+            </ul>
+          </li>
           <li><a class="btn btn-primary" href="contact.html">Contact Us</a></li>
         </ul>
       </nav>
@@ -46,17 +55,77 @@
 
   <main id="main">
 
-    <section class="page-hero">
+    <section class="page-hero division-hero">
       <div class="container">
-        <span class="eyebrow">Aging in place</span>
-        <h1>Aging-in-place planning guide.</h1>
-        <p class="lead">Whether you're remodeling now or building for the decades ahead, these are the features we recommend for a home that stays safe, comfortable and easy to live in at every age.</p>
+        <div class="division-lockup">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#5c3b22"/><path d="M10 24 24 12l14 12" fill="none" stroke="#e0b98f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 22v14h18V22" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M20 36v-7h8v7" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
+          <span>Everable<small>An Everbylt Construction division</small></span>
+        </div>
+        <h1>Aging-in-place remodeling.</h1>
+        <p class="lead">Everable helps Chicagoland homeowners stay safely and comfortably in the homes they love, with accessible bathrooms, safer entries, wider doorways and open, easy-to-navigate spaces that still look beautiful.</p>
         <nav class="pill-nav" aria-label="Jump to section">
+          <a href="#services">Services</a>
           <a href="#numbers">Key measurements</a>
           <a href="#spotlight">Shower project</a>
           <a href="#open-spaces">Open spaces</a>
-          <a href="#checklist">Room-by-room checklist</a>
+          <a href="#checklist">Planning checklist</a>
         </nav>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="feature" style="margin-bottom:48px">
+          <div>
+            <span class="eyebrow walnut">What Everable does</span>
+            <h2>Safer, easier living in the home you already love.</h2>
+            <p>Aging in place means adapting your home so you can live there comfortably and independently as your needs change, whether you're planning ahead, recovering from surgery or caring for a parent.</p>
+            <p>We start with a walkthrough of your home, talk about daily routines and point out the highest-impact changes first. The finished work looks like part of your home, not a hospital.</p>
+            <div class="btn-row">
+              <a class="btn btn-walnut" href="contact.html?service=aging">Schedule a home safety visit</a>
+              <a class="btn btn-outline" href="gallery.html?cat=aging-in-place">See accessible projects</a>
+            </div>
+          </div>
+          <div class="feature-art photo"><img src="gallery/aging-in-place/04-shower-grab-bar-and-corner-seat.jpg" alt="Walk-in shower with a grab bar and built-in corner seat" loading="lazy"></div>
+        </div>
+        <div class="grid grid-3">
+          <div class="card walnut" id="aip-bath">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V8a4 4 0 0 1 8 0"/><path d="M9 8h6"/><path d="M10 12v1M13 12v1M16 12v1M11.5 15v1M14.5 15v1M13 18v1"/><path d="M3 20h18"/></svg></div>
+            <h3>Accessible bathrooms</h3>
+            <p>The most important room to get right.</p>
+            <ul><li>Walk-in and curbless (zero-threshold) showers</li><li>Tub-to-shower conversions</li><li>Built-in shower benches &amp; handheld sprayers</li><li>Comfort-height toilets</li><li>Slip-resistant flooring</li></ul>
+          </div>
+          <div class="card walnut" id="aip-grab">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6v12M19 6v12"/><path d="M5 9h14M5 15h14"/></svg></div>
+            <h3>Grab bars &amp; railings</h3>
+            <p>Solid support exactly where you need it.</p>
+            <ul><li>Grab bars anchored into framing</li><li>Stair railings on both sides</li><li>Bathroom &amp; hallway support rails</li><li>Attractive finishes that match your fixtures</li></ul>
+          </div>
+          <div class="card walnut" id="aip-doors">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><path d="M3 21h18"/><circle cx="14.5" cy="12" r="1"/></svg></div>
+            <h3>Doorways &amp; hardware</h3>
+            <p>Room to move with a walker or wheelchair.</p>
+            <ul><li>Widened doorways</li><li>Offset hinges &amp; pocket doors</li><li>Lever handles in place of knobs</li><li>Lowered thresholds</li></ul>
+          </div>
+          <div class="card walnut" id="aip-entry">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19h18"/><path d="M3 19 17 9h4v10"/><path d="M7 16v-3M12 12.5V9"/></svg></div>
+            <h3>Entries &amp; ramps</h3>
+            <p>Getting in and out safely, in every season.</p>
+            <ul><li>Ramps and low-step entries</li><li>Exterior railings</li><li>Covered, well-lit entrances</li><li>No-step transitions between rooms</li></ul>
+          </div>
+          <div class="card walnut" id="aip-light">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg></div>
+            <h3>Lighting &amp; controls</h3>
+            <p>See clearly, reach easily.</p>
+            <ul><li>Brighter task &amp; hallway lighting</li><li>Night lights &amp; motion-activated lights</li><li>Rocker switches at accessible heights</li><li>Raised outlets</li></ul>
+          </div>
+          <div class="card walnut" id="aip-kitchen">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M4 9h16M8 6h1M8 13v3"/></svg></div>
+            <h3>Kitchens &amp; living spaces</h3>
+            <p>Everyday tasks without the strain.</p>
+            <ul><li>Pull-out shelves &amp; drawers</li><li>Lowered counters or work areas</li><li>Main-floor living conversions</li><li>Non-slip, level flooring</li></ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -271,25 +340,25 @@
             <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#1f3a4d"/><path d="M10 24 24 12l14 12" fill="none" stroke="#e0b98f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 22v14h18V22" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/><path d="M20 36v-7h8v7" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>
             <span class="brand-name">Everbylt<small>Construction</small></span>
           </a>
-          <p>Aging-in-place modifications and quality remodeling for homes across Chicagoland.</p>
-        </div>
-        <div>
-          <h4>Aging in Place</h4>
-          <ul>
-            <li><a href="services.html#aging-in-place">Accessible bathrooms</a></li>
-            <li><a href="services.html#aging-in-place">Grab bars &amp; railings</a></li>
-            <li><a href="services.html#aging-in-place">Wider doorways</a></li>
-            <li><a href="services.html#aging-in-place">Ramps &amp; entries</a></li>
-            <li><a href="aging-in-place.html">Planning checklist</a></li>
-          </ul>
+          <p>Luxury interior remodeling for homes across Chicagoland, and home of Everable, our aging-in-place division.</p>
         </div>
         <div>
           <h4>Remodeling</h4>
           <ul>
-            <li><a href="services.html#windows-doors">Windows &amp; doors</a></li>
             <li><a href="services.html#bathrooms">Bathrooms</a></li>
+            <li><a href="services.html#kitchens">Kitchens</a></li>
+            <li><a href="services.html#windows-doors">Windows &amp; doors</a></li>
             <li><a href="services.html#interiors">Interior remodeling</a></li>
             <li><a href="gallery.html">Project gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Everable &middot; Aging in Place</h4>
+          <ul>
+            <li><a href="aging-in-place.html">About Everable</a></li>
+            <li><a href="aging-in-place.html#services">Accessible modifications</a></li>
+            <li><a href="aging-in-place.html#checklist">Planning checklist</a></li>
+            <li><a href="gallery.html?cat=aging-in-place">Accessible projects</a></li>
           </ul>
         </div>
         <div>

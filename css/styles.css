@@ -259,90 +259,69 @@ p  { margin: 0 0 1em; }
   .topbar .hide-sm { display: none; }
 }
 
-/* ---------- Split hero (home) ---------- */
-.split-hero {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: min(78vh, 720px);
-}
-.split-hero .half {
+/* ---------- Home hero ---------- */
+.hero {
   position: relative;
+  min-height: min(80vh, 720px);
   display: flex;
-  align-items: flex-end;
-  padding: 56px clamp(24px, 5vw, 72px);
+  align-items: center;
   color: var(--white);
-  overflow: hidden;
-  isolation: isolate;
+  background:
+    linear-gradient(90deg, rgba(15,30,41,0.92) 0%, rgba(15,30,41,0.75) 45%, rgba(15,30,41,0.25) 100%),
+    url("../gallery/kitchens/02-open-kitchen-with-wood-ceiling.jpg") center 60% / cover no-repeat,
+    var(--navy-deep);
+  padding: 80px 0;
 }
-.split-hero .half::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background-size: cover;
-  background-position: center;
-  transform: scale(1.02);
-  transition: transform 0.6s ease;
-}
-.split-hero .half:hover::before { transform: scale(1.06); }
-.split-hero .aging   { background: var(--walnut); }
-.split-hero .aging::before {
-  background-image:
-    linear-gradient(180deg, rgba(58,36,20,0.30) 0%, rgba(58,36,20,0.80) 45%, rgba(44,27,15,0.96) 100%),
-    url("../gallery/aging-in-place/04-shower-grab-bar-and-corner-seat.jpg");
-}
-.split-hero .build   { background: var(--navy); }
-.split-hero .build::before {
-  background-image:
-    linear-gradient(180deg, rgba(15,30,41,0.30) 0%, rgba(15,30,41,0.80) 45%, rgba(12,24,33,0.96) 100%),
-    url("../gallery/before-after/02-primary-bath-tub-and-shower-after.jpg");
-}
-.split-hero .art {
-  position: absolute;
-  top: 40px;
-  right: 40px;
-  width: min(42%, 220px);
-  opacity: 0.18;
-  z-index: -1;
-}
-.split-hero .half-inner { max-width: 30rem; }
-.split-hero .eyebrow { color: var(--tan); }
-.split-hero .aging .eyebrow { color: #ecd6bf; }
-.split-hero h2 {
-  color: var(--white);
-  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
-}
-.split-hero p { color: rgba(255,255,255,0.88); font-size: 1.15rem; }
-.split-hero ul {
-  list-style: none;
-  padding: 0;
-  margin: 0 0 1.6em;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.split-hero li {
-  font-size: 0.95rem;
-  font-weight: 600;
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(255,255,255,0.14);
-  border: 1px solid rgba(255,255,255,0.25);
+.hero-inner { max-width: 38rem; }
+.hero h1 { color: var(--white); font-size: clamp(2.4rem, 5.5vw, 4rem); }
+.hero .lead { color: rgba(255,255,255,0.88); margin-bottom: 1.6em; }
+.hero .eyebrow { color: var(--tan); }
+@media (max-width: 700px) {
+  .hero {
+    min-height: 0;
+    padding: 64px 0;
+    background:
+      linear-gradient(180deg, rgba(15,30,41,0.70) 0%, rgba(15,30,41,0.92) 70%),
+      url("../gallery/kitchens/02-open-kitchen-with-wood-ceiling.jpg") center / cover no-repeat,
+      var(--navy-deep);
+  }
 }
 
-.hero-intro {
+/* Photo cards (home "What we build") */
+.photo-card {
+  display: flex;
+  flex-direction: column;
   background: var(--white);
-  border-bottom: 1px solid var(--line);
-  padding: 40px 0;
-  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--ink);
+  transition: box-shadow 0.25s, transform 0.25s;
 }
-.hero-intro h1 { font-size: clamp(1.9rem, 4.2vw, 3rem); margin-bottom: 0.3em; }
-.hero-intro p { margin: 0 auto; }
+.photo-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); color: var(--ink); }
+.photo-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-card-body { padding: 20px 22px 24px; display: flex; flex-direction: column; flex: 1; }
+.photo-card h3 { margin-bottom: 0.3em; }
+.photo-card p { color: var(--ink-soft); font-size: 1rem; flex: 1; }
+.photo-card .more { font-weight: 700; color: var(--brown); }
 
+/* Everable division band */
+.division-band {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--walnut-tint);
+  border: 1px solid var(--line);
+  border-top: 6px solid var(--walnut);
+}
+.division-photo img { width: 100%; height: 100%; object-fit: cover; min-height: 320px; }
+.division-text { padding: clamp(28px, 5vw, 56px); align-self: center; }
+.division-text .eyebrow { color: var(--walnut); }
 @media (max-width: 800px) {
-  .split-hero { grid-template-columns: 1fr; min-height: 0; }
-  .split-hero .half { padding: 200px 20px 48px; min-height: 420px; }
-  .split-hero .art { top: 24px; right: 20px; width: 120px; }
+  .division-band { grid-template-columns: 1fr; }
+  .division-photo img { max-height: 340px; min-height: 0; }
 }
 
 /* ---------- Page hero (inner pages) ---------- */
@@ -968,4 +947,120 @@ fieldset.field { border: 0; padding: 0; margin: 0 0 20px; }
   .card, .stat { box-shadow: none; break-inside: avoid; }
   .guide-grid { grid-template-columns: 1fr 1fr; gap: 12pt; }
   .stats { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ---------- Everable dropdown ---------- */
+.has-sub { position: relative; }
+.sub-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 6px 30px 6px 16px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--walnut);
+  cursor: pointer;
+  position: relative;
+}
+.sub-toggle .sub-sm {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.sub-toggle::after {
+  content: "";
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-70%) rotate(45deg);
+  transition: transform 0.2s;
+}
+.has-sub.open .sub-toggle::after { transform: translateY(-30%) rotate(-135deg); }
+.sub-toggle:hover, .has-sub.open .sub-toggle { background: var(--walnut-tint); }
+.sub-toggle[aria-current="page"] { box-shadow: inset 0 -3px 0 var(--brown); }
+.sub {
+  list-style: none;
+  margin: 0;
+  padding: 10px;
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 270px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--walnut);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  z-index: 70;
+}
+.main-nav .sub { flex-direction: column; align-items: stretch; gap: 2px; }
+.has-sub.open .sub { display: flex; }
+.sub-intro {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  padding: 6px 14px 8px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 4px;
+}
+.main-nav .sub a { border-radius: 8px; padding: 10px 14px; }
+.main-nav .sub a:hover { background: var(--walnut-tint); color: var(--walnut); }
+
+@media (max-width: 900px) {
+  .sub-toggle { width: 100%; padding: 12px 40px 12px 16px; border-radius: 10px; font-size: 1.15rem; }
+  .sub-toggle::after { right: 20px; }
+  .sub {
+    position: static;
+    box-shadow: none;
+    border: 0;
+    border-left: 4px solid var(--walnut);
+    border-radius: 0;
+    margin: 4px 0 8px 16px;
+    padding: 4px 0 4px 8px;
+    min-width: 0;
+  }
+}
+
+/* Everable division page */
+.division-hero {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(224,185,143,0.20), transparent 45%),
+    linear-gradient(135deg, #3d2716, #5c3b22);
+}
+.division-lockup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+  color: var(--white);
+}
+.division-lockup svg { width: 56px; height: 56px; flex-shrink: 0; box-shadow: 0 0 0 2px rgba(255,255,255,0.25); border-radius: 12px; }
+.division-lockup span { font-family: var(--font-head); font-size: 1.9rem; font-weight: 700; line-height: 1; }
+.division-lockup small {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tan);
+  margin-top: 6px;
+}
+.eyebrow.walnut { color: var(--walnut); }
+
+/* Phone menu: scroll inside the menu when it is taller than the screen,
+   and hide the floating call button while the menu is open. */
+@media (max-width: 900px) {
+  .main-nav { max-height: calc(100vh - 120px); max-height: calc(100dvh - 120px); overflow-y: auto; }
+  .nav-open .mobile-call { display: none; }
 }

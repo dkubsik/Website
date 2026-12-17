@@ -10,6 +10,30 @@
     });
   }
 
+  // Everable dropdown: opens on click/tap or keyboard; closes on outside click or Escape
+  document.querySelectorAll(".has-sub").forEach(function (item) {
+    var btn = item.querySelector(".sub-toggle");
+    var setOpen = function (open) {
+      item.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      setOpen(!item.classList.contains("open"));
+    });
+    document.addEventListener("click", function (e) {
+      if (!item.contains(e.target)) setOpen(false);
+    });
+    item.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { setOpen(false); btn.focus(); }
+    });
+    // Hover to open on desktop mice
+    if (window.matchMedia("(hover: hover) and (min-width: 901px)").matches) {
+      item.addEventListener("mouseenter", function () { setOpen(true); });
+      item.addEventListener("mouseleave", function () { setOpen(false); });
+    }
+  });
+
   // Footer year
   document.querySelectorAll("[data-year]").forEach(function (el) {
     el.textContent = new Date().getFullYear();

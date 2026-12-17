@@ -3,11 +3,15 @@
 // from the folders inside gallery/ (see README).
 (function () {
   var CATEGORIES = {
-    "aging-in-place": "Aging in Place",
     "bathrooms": "Bathrooms",
+    "kitchens": "Kitchens",
     "windows-doors": "Windows & Doors",
-    "interiors": "Interiors"
+    "interiors": "Interiors",
+    "aging-in-place": "Everable · Aging in Place"
   };
+  // The Everable (aging-in-place) division has its own filter and is left out of "All projects".
+  var DIVISION = "aging-in-place";
+  function inAll(p) { return p.category !== DIVISION; }
 
   var grid = document.getElementById("gallery-grid");
   var filters = document.getElementById("gallery-filters");
@@ -26,7 +30,7 @@
   }
 
   function render(cat) {
-    visible = cat === "all" ? photos : photos.filter(function (p) { return p.category === cat; });
+    visible = cat === "all" ? photos.filter(inAll) : photos.filter(function (p) { return p.category === cat; });
     grid.innerHTML = "";
     visible.forEach(function (p, i) {
       var b = document.createElement("button");
@@ -57,7 +61,7 @@
     var cats = Object.keys(CATEGORIES).filter(function (c) { return counts[c]; })
       .concat(Object.keys(counts).filter(function (c) { return !CATEGORIES[c]; }));
     if (cats.length < 2) return;
-    [["all", "All projects", photos.length]].concat(cats.map(function (c) { return [c, label(c), counts[c]]; }))
+    [["all", "All projects", photos.filter(inAll).length]].concat(cats.map(function (c) { return [c, label(c), counts[c]]; }))
       .forEach(function (f) {
         var b = document.createElement("button");
         b.type = "button";
@@ -151,6 +155,8 @@
       if (pairs.length) buildBeforeAfter(pairs);
       if (!photos.length && !pairs.length) { empty.hidden = false; return; }
       buildFilters();
-      render("all");
+      var want = new URLSearchParams(location.search).get("cat");
+      render(want && photos.some(function (p) { return p.category === want; }) ? want : "all");
+      if (want) document.getElementById("gallery-filters").scrollIntoView();
     });
 })();

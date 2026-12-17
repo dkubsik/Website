@@ -19,7 +19,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 GALLERY = ROOT / "gallery"
 EXTS = {".jpg", ".jpeg", ".png", ".webp", ".gif", ".avif"}
-ORDER = ["aging-in-place", "bathrooms", "windows-doors", "interiors"]
+ORDER = ["bathrooms", "kitchens", "windows-doors", "interiors", "aging-in-place"]
 BEFORE_AFTER = "before-after"
 
 
