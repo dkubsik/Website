@@ -1,4 +1,4 @@
-// Everable Construction: shared site behavior
+// Everbylt Construction: shared site behavior
 (function () {
   // Mobile menu
   var toggle = document.querySelector(".nav-toggle");

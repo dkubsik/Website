@@ -1,4 +1,4 @@
-// Everable Construction: project gallery
+// Everbylt Construction: project gallery
 // Photos are listed in gallery/gallery.json, which is rebuilt automatically
 // from the folders inside gallery/ (see README).
 (function () {
