@@ -80,7 +80,7 @@
     if (box) box.checked = true;
   }
 
-  var CONTACT_EMAIL = "contact@everableconstruction.com";
+  var CONTACT_EMAIL = "contact@everbylt.com";
   var status = document.getElementById("form-status");
   function show(kind, msg) {
     status.className = "form-status " + kind;

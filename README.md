@@ -47,7 +47,7 @@ after adding photos.
 Search the files for these placeholder values and replace them with your own:
 
 - **Phone:** `(630) 555-0100` and `+16305550100`, in every `.html` file.
-- **Email:** `contact@everableconstruction.com` is set. To change it, replace it in every `.html` file and in `js/main.js`.
+- **Email:** `contact@everbylt.com` is set. To change it, replace it in every `.html` file and in `js/main.js`.
 - **Home, services & guide photos:** These use specific gallery photos, listed in `index.html`,
   `services.html`, `aging-in-place.html`, and near the top of `css/styles.css` (the home page hero background). If you rename
   or delete one of those photos, update it there too.
