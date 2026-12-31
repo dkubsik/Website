@@ -17,8 +17,11 @@
       item.classList.toggle("open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
     };
+    var hoverOpenedAt = 0;
     btn.addEventListener("click", function (e) {
       e.stopPropagation();
+      // If hovering just opened it, a click right after should keep it open
+      if (Date.now() - hoverOpenedAt < 600) { setOpen(true); return; }
       setOpen(!item.classList.contains("open"));
     });
     document.addEventListener("click", function (e) {
@@ -29,7 +32,7 @@
     });
     // Hover to open on desktop mice
     if (window.matchMedia("(hover: hover) and (min-width: 901px)").matches) {
-      item.addEventListener("mouseenter", function () { setOpen(true); });
+      item.addEventListener("mouseenter", function () { hoverOpenedAt = Date.now(); setOpen(true); });
       item.addEventListener("mouseleave", function () { setOpen(false); });
     }
   });
